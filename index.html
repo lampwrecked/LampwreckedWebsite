@@ -57,6 +57,8 @@ h2{font-size:clamp(2rem,4vw,3.5rem);font-weight:700;letter-spacing:-.02em}
 #work{background:transparent}
 .card-media{position:absolute;inset:0;z-index:0;overflow:hidden}
 .card-media video{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease,filter .4s ease;filter:saturate(.85) contrast(1.05)}
+.card-media.eye::after{background:linear-gradient(to top,rgba(10,10,10,.92) 0%,rgba(10,10,10,.6) 40%,rgba(10,10,10,.35) 70%,rgba(10,10,10,.2) 100%)}
+.card-media.eye video{filter:none}
 .card:hover .card-media video{transform:scale(1.04);filter:saturate(1) contrast(1.05)}
 .card-media::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(10,10,10,.95) 0%,rgba(10,10,10,.85) 40%,rgba(10,10,10,.7) 70%,rgba(10,10,10,.55) 100%);z-index:1;pointer-events:none}
 .card-content{position:relative;z-index:2;padding:2.5rem;display:flex;flex-direction:column;gap:1.25rem;min-height:420px}
@@ -209,7 +211,7 @@ footer{flex-direction:column;gap:.5rem;align-items:flex-start;padding:1.5rem 1.2
   <div class="grid">
 
     <a class="card" href="https://publicfacing.art" target="_blank">
-      <div class="card-media">
+      <div class="card-media eye">
         <video autoplay muted loop playsinline preload="metadata" poster="media/publicfacing-eye.jpg?v=2">
           <source src="media/publicfacing-eye.mp4?v=2" type="video/mp4">
         </video>
